@@ -16,5 +16,6 @@
     "sdmc:/aw-nx2/",
     "sdmc:/switch/aw-nx2/"
   ],
-  "requiredDeletion": []
+  "requiredDeletion": [],
+  "dependencies": {}
 }

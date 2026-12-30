@@ -14,5 +14,6 @@
   "path": "sdmc:/switch/NFSHP2-Switch2/",
   "updated": "24/12/2026 03:03",
   "userDeletion": [],
-  "requiredDeletion": []
+  "requiredDeletion": [],
+  "dependencies": {}
 }

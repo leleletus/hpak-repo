@@ -15,5 +15,6 @@
   "userDeletion": [
     "sdmc:/switch/fo4/"
   ],
-  "requiredDeletion": []
+  "requiredDeletion": [],
+  "dependencies": {}
 }

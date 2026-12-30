@@ -13,7 +13,8 @@
   "file": "bo2requiem-Switch2.zip",
   "updated": "28/12/2026 01:00",
   "userDeletion": [
-    "sdmc:/switch/t6gameSW2/"
+    "sdmc:/switch/t6gameSW2"
   ],
-  "requiredDeletion": []
+  "requiredDeletion": [],
+  "dependencies": {}
 }
