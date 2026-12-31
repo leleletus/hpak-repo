@@ -1,0 +1,20 @@
+{
+  "name": "chlorine",
+  "version": "1.3.1",
+  "title": "Chlorine",
+  "author": "Ben216k",
+  "description": "Switch 2 Crash Reporter",
+  "details": "The Chlorine app is used for getting crash reports out of the error log. It presents them for partial viewing on the console, and can place the full report onto your SD card at sdmc:/chlorine.\n\nThe app can also list and save errors that aren't crash reports. Do not share these, they can have your console's serial number and Wi-Fi name.\n\nChlorine requires kaiHEN v1.0.0 or later. If you used a version of Chlorine before kaiHEN v1.0.0, you want to delete sdmc:/kaihen/contents/0400000000000036/exefs/rtld if you still have it.",
+  "license": "GPL-2.0-only",
+  "changelog": "1.3.1: Chlorine will no longer complain about not knowing if kaiHEN 1.0.0 supports it.",
+  "category": "Tools",
+  "url": "https://github.com/Ben216k/Chlorine",
+  "source": "https://github.com/Ben216k/Chlorine/releases/latest/download/chlorine.nro",
+  "file": "chlorine.nro",
+  "updated": "29/12/2026 22:31",
+  "dependencies": {},
+  "requiredDeletion": [],
+  "userDeletion": [
+    "sdmc:/chlorine"
+  ]
+}

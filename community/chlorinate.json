@@ -1,0 +1,23 @@
+{
+  "name": "chlorinate",
+  "version": "1.0.0",
+  "title": "Chlorinate",
+  "author": "Ben216k",
+  "description": "Error SD Redirect",
+  "details": "Chlorinate is a kaiHEN plugin that redirects the console Error History on the NAND to the SD card while booted into kaiHEN. It also automatically extracts Chlorine crash reports from the log into an accessible place on the SD card.\n\nChlorinate requires kaiHEN v1.0.0 or later. Redirection requires exFAT firmware (v23.0.1 variant b). Without, redirection is skipped and errors continue going to the console Error History on the NAND.\n\nAfter installing, reload HEN or use a plugin manager to start Chlorinate.\n\nTo uninstall, remove the plugin, then reboot your console. erpt will continue to write to the SD card until your console reboots. It is only safe to delete sdmc:/kaihen/erpt AFTER rebooting your console.\n\nDo not share sdmc:/kaihen/erpt. It holds your console's serial number and connected WiFi names.",
+  "license": "GPL-2.0-only",
+  "changelog": "1.0.0: The initial release of Chlorinate!",
+  "category": "Tools",
+  "url": "https://github.com/Ben216k/Chlorinate",
+  "source": "https://github.com/Ben216k/Chlorinate/releases/latest/download/chlorinate.nso",
+  "file": "chlorinate.nso",
+  "path": "sdmc:/kaihen/plugins/chlorinate/",
+  "updated": "28/12/2026 06:02",
+  "dependencies": {},
+  "requiredDeletion": [
+    "sdmc:/kaihen/plugins/chlorinate/chlorinate.nsp",
+    "sdmc:/kaihen/plugins/chlorinate/log.txt",
+    "sdmc:/kaihen/plugins/chlorinate/log-old.txt"
+  ],
+  "userDeletion": []
+}
