@@ -1,0 +1,22 @@
+{
+  "name": "nx2upload",
+  "version": "0.1.5",
+  "title": "nx2upload Companion",
+  "author": "nx2upload",
+  "description": "Files, homebrew, saves and kaiHEN plugins, with an app for your computer.",
+  "details": "The console's part of nx2upload. It installs a small kaiHEN plugin that lets the nx2upload app on Windows, Mac or Linux send files over Wi-Fi or USB, manage homebrew, mods, cheats and saves, and make backups.\n\nOpen it once from the homebrew menu and choose Install. The app for your computer is at github.com/nx2upload/nx2upload.",
+  "license": "GPLv3",
+  "changelog": "- The Store shows downloads and GitHub stars, and can be sorted by both.\n- Games look like Apps and Store: filters, search, sort, and columns for last played, version and size. The version comes from the game file itself (NUP).\n- Apps and Store have icons as buttons, and \"Installed\" stands beside the name, as in the desktop app. The bottom of the screen says what the chosen button does.\n- The Files button in Apps is gone.\n- The \"With kaiHEN\" switch works with kaiHEN 1.0.0 too.\n- A tap on a page or a filter no longer marks an app or a game that you did not choose.\n- Lists fill the page to the bottom. A gap there looked like the end of the list.",
+  "category": "Tools",
+  "url": "https://github.com/nx2upload/nx2upload",
+  "source": "https://github.com/nx2upload/nx2upload/releases/latest/download/nx2upload.nro",
+  "file": "nx2upload.nro",
+  "path": "sdmc:/switch/nx2upload/",
+  "updated": "30/12/2026 23:23",
+  "dependencies": {},
+  "requiredDeletion": [],
+  "userDeletion": [
+    "sdmc:/switch/nx2upload",
+    "sdmc:/kaihen/plugins/nx2upload/nx2upload.nso"
+  ]
+}
